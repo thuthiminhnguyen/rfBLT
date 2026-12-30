@@ -1,3 +1,44 @@
-.Rproj.user
+# R session, history, and workspace files
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+.Renviron
+
+# RStudio / IDE files
+.Rproj.user/
+.vscode/
+
+# R package build, check, and compiled artifacts
+*.tar.gz
+*.Rcheck/
+inst/doc/
+Meta/
+doc/
+src/*.o
+src/*.so
+src/*.dll
+*-Ex.R
+Rplots.pdf
+Rprof.out
+*.Rprof
+
+# R Markdown / knitr / rendered outputs
+*.html
 *.md
-inst/doc
+!README.md
+!LICENSE.md
+*_cache/
+*_files/
+/cache/
+
+# OS and temporary files
+.DS_Store
+._*
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*~
+tory
